@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-navy text-white;
+    background: #081B3A;
+    background-image: radial-gradient(ellipse at top, rgba(34,230,201,0.08) 0%, transparent 55%);
+    min-height: 100vh;
+  }
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: #081B3A; }
+  ::-webkit-scrollbar-thumb { background: #22E6C9; border-radius: 2px; }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(13, 37, 80, 0.55);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(34, 230, 201, 0.12);
+  }
+  .glow-teal {
+    box-shadow: 0 0 20px rgba(34, 230, 201, 0.25), 0 0 40px rgba(34, 230, 201, 0.08);
+  }
+  .glow-teal-sm {
+    box-shadow: 0 0 10px rgba(34, 230, 201, 0.2);
+  }
+  .text-glow {
+    text-shadow: 0 0 20px rgba(34, 230, 201, 0.5);
+  }
+  .btn-glow {
+    box-shadow: 0 0 24px rgba(34, 230, 201, 0.4), 0 4px 16px rgba(0,0,0,0.3);
+  }
+  .btn-glow:hover {
+    box-shadow: 0 0 36px rgba(34, 230, 201, 0.6), 0 6px 20px rgba(0,0,0,0.4);
+  }
+  .card-hover {
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .card-hover:hover {
+    transform: translateY(-2px);
+    border-color: rgba(34, 230, 201, 0.4);
+    box-shadow: 0 8px 32px rgba(34, 230, 201, 0.15);
+  }
+  .animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+}
